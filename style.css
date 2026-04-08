@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+/* HEADER */
+header {
+    background-color: #1a5c35;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* SECTION */
+section {
+    padding: 20px;
+    margin: 20px;
+    background: white;
+    border-radius: 10px;
+}
+
+/* SKILL */
+.skill ul {
+    list-style: none;
+    padding: 0;
+}
+
+.skill li {
+    background: #1a5c35;
+    color: white;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+/* PROJECT */
+.card {
+    background: #eee;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #1a5c35;
+    color: white;
+}
